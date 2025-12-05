@@ -28,6 +28,7 @@ on:
 
   ## Manual Trigger
   workflow_dispatch:
+
 jobs:
   echo-event:
     runs-on: ubuntu-24.04
